@@ -156,7 +156,7 @@ subtitle:
     <div class="col-md-9">
       <div class="card-body">
         <h3 class="card-title"><a class="htrans" href="{{ '2026-01-01-Norms' | relative_url }}">Norms and Inequalities</a></h3>
-        <p class="card-text">Measuring size, distance, and stability in vector and matrix spaces through norms and their fundamental inequalities.</p>
+        <p class="card-text">Vector and matrix norms, their ordering and duality, and the standard inequalities between them.</p>
       </div>
     </div>
     <div class="center">
@@ -173,7 +173,7 @@ subtitle:
     <div class="col-md-9">
       <div class="card-body">
         <h3 class="card-title"><a class="htrans" href="{{ '2026-01-01-Matrix-Decompositions' | relative_url }}">Matrix Decompositions</a></h3>
-        <p class="card-text">Canonical matrix decompositions and variational characterizations that underpin dimensionality reduction, optimization, and spectral methods</p>
+        <p class="card-text">Spectral, SVD, polar, QR, and Schur decompositions, with Courant-Fischer and Eckart-Young.</p>
       </div>
     </div>
     <div class="center">
@@ -190,7 +190,7 @@ subtitle:
     <div class="col-md-9">
       <div class="card-body">
         <h3 class="card-title"><a class="htrans" href="{{ '2026-01-01-Asymptotic-Notations' | relative_url }}">Asymptotic Notation and Stochastic Convergence</a></h3>
-        <p class="card-text">Standard asymptotic notation and probabilistic limit tools for analyzing convergence, consistency, and stochastic approximation.</p>
+        <p class="card-text">Big-O and little-o, their stochastic versions, modes of convergence, Slutsky, the law of large numbers, and the CLT.</p>
       </div>
     </div>
     <div class="center">
@@ -207,7 +207,7 @@ subtitle:
     <div class="col-md-9">
       <div class="card-body">
         <h3 class="card-title"><a class="htrans" href="{{ '2026-01-01-Random-Projections' | relative_url }}">Random Projections</a></h3>
-        <p class="card-text">Random linear embeddings and geometric principles for dimension reduction in high-dimensional spaces.</p>
+        <p class="card-text">Johnson-Lindenstrauss and subspace embeddings: why a random linear map preserves distances, and how few dimensions it needs.</p>
       </div>
     </div>
     <div class="center">
@@ -223,7 +223,7 @@ subtitle:
     <div class="col-md-9">
       <div class="card-body">
         <h3 class="card-title"><a class="htrans" href="{{ '2026-01-01-Matrix-Concentration-and-Perturbation-Inequalities' | relative_url }}">Matrix Concentration and Perturbation Inequalities</a></h3>
-        <p class="card-text">Probabilistic inequalities and perturbation bounds governing the behavior of random matrices and their spectra.</p>
+        <p class="card-text">Hanson-Wright, matrix Bernstein, Weyl, and Davis-Kahan, and how they combine in low-rank plus noise models.</p>
       </div>
     </div>
     <div class="center">

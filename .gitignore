@@ -11,3 +11,6 @@ ehthumbs.db
 Gemfile.lock
 
 beautiful-jekyll-theme-*.gem
+
+# local-only drafts (jekyll builds them only with --drafts)
+_drafts/

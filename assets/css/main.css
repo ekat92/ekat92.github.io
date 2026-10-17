@@ -1348,3 +1348,15 @@ pre {
   font-style: italic;
   font-size: 1rem;
 }
+
+/* Wide display equations scroll sideways inside their own box instead of
+   widening the whole page on narrow screens. */
+.MJXc-display, .MathJax_Display {
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+/* Boxed statements that contain an equation scroll sideways too. */
+.box-note, .box-warning, .box-error, .box-success {
+  overflow-x: auto;
+}
